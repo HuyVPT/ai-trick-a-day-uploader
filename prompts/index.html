@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Trick A Day · Prompts</title>
+<meta name="description" content="The full prompts and steps from AI Trick A Day videos.">
+<style>
+:root{--ink:#1E1B18;--paper:#fbf6ec;--card:#FFFDF8;--accent:#E4572E;--mark:#FFD84D}
+body{font:17px/1.55 system-ui,-apple-system,sans-serif;max-width:720px;margin:0 auto;padding:28px 16px 60px;color:var(--ink);background:var(--paper)}
+h1{font-size:30px;margin:0 0 4px}h1 span{background:linear-gradient(var(--mark),var(--mark)) no-repeat 0 88%/100% 40%}
+.lead{margin:0 0 24px;color:#5b524a}
+section{background:var(--card);border:3px solid var(--ink);border-radius:14px;box-shadow:5px 5px 0 var(--ink);padding:16px 18px;margin:0 0 22px;scroll-margin-top:16px}
+section:target{box-shadow:5px 5px 0 var(--accent)}
+h2{font-size:20px;margin:0 0 10px}.n{color:var(--accent);font-family:ui-monospace,monospace}
+pre{white-space:pre-wrap;word-wrap:break-word;font:15px/1.5 ui-monospace,Consolas,monospace;background:#F4EFE6;border-radius:8px;padding:12px;margin:0 0 10px}
+button{font:700 15px system-ui;border:2px solid var(--ink);background:var(--ink);color:#FFF8EC;border-radius:999px;padding:6px 16px;cursor:pointer}
+.src{font-size:14px;margin:10px 0 0}a{color:#c2410c}
+footer{font-size:14px;color:#5b524a}
+</style></head><body>
+<h1>AI Trick A Day · <span>Prompts</span></h1>
+<p class="lead">The full prompts and steps from the videos, newest first. New AI trick every day on
+<a href="https://www.youtube.com/@TheAITrickADay">YouTube</a>.</p>
+
+<section id="008">
+  <h2><span class="n">#008</span> NANO BANANA 3</h2>
+  <pre>Here's my brand style setup for Nano Banana 3 in Gemini:
+1. Open Gemini, find Styles and create a new style.
+2. Add 3 to 5 reference images that share one look (your posts, product shots, logo).
+3. Save your brand colors and fonts in it.
+4. Give it a short name, like mybrand.
+5. Use it in a prompt: Create a 9:16 poster for [event], [date], [city] in the @mybrand style. Big headline, lots of empty space.
+6. Want one change? Select that object and edit only it.
+Rolling out to everyone 18+ in Gemini; limits depend on your plan.</pre>
+  <button type="button" data-copy="008">Copy</button>
+  
+</section>
+<footer><p>Contact: <a href="mailto:ai.trick.a.day@gmail.com">ai.trick.a.day@gmail.com</a></p></footer>
+<script>
+document.querySelectorAll("button[data-copy]").forEach(function (b) {
+  b.addEventListener("click", function () {
+    var t = document.querySelector("#" + CSS.escape(b.dataset.copy) + " pre").textContent;
+    try { navigator.clipboard.writeText(t).then(function () { b.textContent = "Copied"; }); } catch (e) {}
+  });
+});
+</script>
+</body></html>
